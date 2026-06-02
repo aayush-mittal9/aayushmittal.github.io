@@ -485,6 +485,13 @@
     color: var(--accent);
   }
 
+  /* Tweet embed: keep it contained, don't blow out the column */
+  .tweet-embed {
+    margin-top: 12px;
+    max-width: 520px;
+  }
+  .tweet-embed .twitter-tweet { margin: 0 !important; }
+
   /* DVD bounce canvas — sits behind everything */
   #dvd {
     position: fixed;
@@ -639,6 +646,22 @@
       posts about kernels and quantization, paper notes, and the occasional
       mistake I want to remember.
     </p>
+    <ul class="tight">
+      <li>
+        <span class="when">2026 - Jun</span>
+        <span class="what">
+          <strong><a href="https://x.com/driftaware9/status/2061808512284713074" class="link" target="_blank" rel="noopener">How LLM Inference Actually Works: A Getting Started Guide</a></strong>
+          <em>longform · the bandwidth equation, tiling, decode as naive matmul at model scale</em>
+          <div class="tweet-embed">
+            <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none">
+              <p lang="zxx" dir="ltr"><a href="https://t.co/0DUzTwGrPj">https://t.co/0DUzTwGrPj</a></p>
+              &mdash; Aayush (@driftaware9)
+              <a href="https://x.com/driftaware9/status/2061808512284713074?ref_src=twsrc%5Etfw">June 2, 2026</a>
+            </blockquote>
+          </div>
+        </span>
+      </li>
+    </ul>
     <p>
       I also post short, terse updates on
       <a href="https://x.com/driftaware9" class="link">Twitter</a>
@@ -932,6 +955,8 @@
     loop();
   })();
 </script>
+
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 </body>
 </html>
